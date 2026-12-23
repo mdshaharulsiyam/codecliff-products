@@ -1,17 +1,21 @@
-# Careeroo downloads
+# CodeCliff products
+
+Desktop apps by CodeCliff Solution.
+
+## Careeroo
 
 The Careeroo desktop app collects job posts from LinkedIn, Facebook groups and job sites, sorts them with AI and helps you apply.
 
-- **[Download for Windows](https://github.com/mdshaharulsiyam/careeroo-downloads/releases/latest/download/Careeroo-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
-- **[Download for Mac](https://github.com/mdshaharulsiyam/careeroo-downloads/releases/latest/download/Careeroo-Mac.dmg)** (Apple chip, M1 or newer, macOS 13.0 or newer)
+- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.5/Careeroo-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
+- **[Download for Mac](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.5/Careeroo-Mac.dmg)** (Apple chip, M1 or newer, macOS 13.0 or newer)
 
-## First time you open it
+## First time you open an app
 
-The app is not signed with a Microsoft or Apple certificate yet, so your computer asks once.
+Our apps are not signed with a Microsoft or Apple certificate yet, so your computer asks once.
 
 **Windows:** if you see "Windows protected your PC", click **More info**, then **Run anyway**.
 
-**Mac:** open the downloaded file and drag Careeroo to Applications. Open it once and close the warning. Then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
+**Mac:** open the downloaded file and drag the app to Applications. Open it once and close the warning. Then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
 
 Each release has a `SHA256SUMS.txt` file to check your download.
 
