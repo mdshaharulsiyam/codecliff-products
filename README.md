@@ -13,8 +13,8 @@ The Careeroo desktop app collects job posts from LinkedIn, Facebook groups and j
 
 One assistant across your Windows PC and Android phone. It uses your own Claude or Antigravity CLI on the PC.
 
-- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.0/Personal-AI-Agent-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
-- **[Download for Android](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.0/Personal-AI-Agent-Android.apk)** (Android 10 or newer, 64-bit ARM)
+- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.1/Personal-AI-Agent-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
+- **[Download for Android](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.1/Personal-AI-Agent-Android.apk)** (Android 10 or newer, 64-bit ARM)
 
 ## First time you open an app
 
