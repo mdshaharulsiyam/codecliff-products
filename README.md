@@ -6,8 +6,8 @@ Desktop apps by CodeCliff Solution.
 
 The Careeroo desktop app collects job posts from LinkedIn, Facebook groups and job sites, sorts them with AI and helps you apply.
 
-- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.5/Careeroo-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
-- **[Download for Mac](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.5/Careeroo-Mac.dmg)** (Apple chip, M1 or newer, macOS 13.0 or newer)
+- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.12/Careeroo-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
+- **[Download for Mac](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/careeroo-v1.2.12/Careeroo-Mac.dmg)** (Apple chip, M1 or newer, macOS 13.0 or newer)
 
 ## Personal AI Agent
 
