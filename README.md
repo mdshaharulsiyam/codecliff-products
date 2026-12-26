@@ -1,6 +1,6 @@
 # CodeCliff products
 
-Desktop apps by CodeCliff Solution.
+Desktop and Android apps by CodeCliff Solution.
 
 ## Careeroo
 
@@ -15,6 +15,19 @@ One assistant across your Windows PC and Android phone. It uses your own Claude 
 
 - **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.2/Personal-AI-Agent-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
 - **[Download for Android](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/personal-ai-agent-v0.1.2/Personal-AI-Agent-Android.apk)** (Android 10 or newer, 64-bit ARM)
+
+## Renteroo Collector
+
+The desktop app for Renteroo admins. It reads to-let and buy/sell posts from Facebook groups and sends them to Renteroo. It needs a Renteroo admin's collector key and Google Chrome.
+
+- **[Download for Windows](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/renteroo-collector-v1.0.1/Renteroo-Collector-Windows-Setup.exe)** (Windows 10 or 11, 64-bit)
+- **[Download for Mac](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/renteroo-collector-v1.0.1/Renteroo-Collector-Mac.dmg)** (Apple chip, M1 or newer)
+
+## Settlo
+
+The Android app for [Settlo](https://settlo.codecliff.tech). It reads the payment SMS of bKash, Nagad, Rocket, Upay and banks on your phone and matches them with your orders.
+
+- **[Download for Android](https://github.com/mdshaharulsiyam/codecliff-products/releases/download/settlo-v1.0.0/Settlo.apk)** (Android 7 or newer)
 
 ## First time you open an app
 
